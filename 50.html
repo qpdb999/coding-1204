@@ -1,0 +1,167 @@
+
+<!--
+
+    오늘 배운 내용
+
+이번에는 HTML에서 사용자에게 정보를 입력받는 Form 태그를 더 자세히 배웠다.
+
+fieldset과 legend를 사용하면 입력 항목을 그룹으로 묶고 제목을 지정할 수 있다.
+
+또한 button, select, textarea 등을 활용하면
+다양한 형태의 입력 화면을 만들 수 있다는 것을 알게 되었다.
+
+    정의
+
+1) fieldset
+관련된 입력 항목들을 하나의 그룹으로 묶는 태그이다.
+
+2) legend
+fieldset으로 묶인 그룹의 제목을 지정하는 태그이다.
+
+3) button
+사용자가 클릭할 수 있는 버튼을 만드는 태그이다.
+
+4) select
+여러 선택 항목 중 하나를 선택할 수 있는 목록을 만드는 태그이다.
+
+5) option
+select 안에서 선택할 수 있는 항목을 만드는 태그이다.
+
+6) textarea
+여러 줄의 글을 입력할 수 있는 입력 영역을 만드는 태그이다.
+
+    사용 방법
+
+1) fieldset과 legend
+
+<fieldset>
+    <legend>개인 정보</legend>
+    이름: <input type="text">
+</fieldset>
+
+2) select와 option
+
+<select name="language">
+    <option value="html">HTML</option>
+    <option value="css">CSS</option>
+    <option value="java">Java</option>
+</select>
+
+3) textarea
+
+<textarea rows="5" cols="30">
+</textarea>
+
+4) button
+
+<button type="button">확인하기</button>
+
+버튼의 주요 type
+
+- button : 일반적인 버튼
+- submit : 폼 제출
+- reset : 폼 입력 내용 초기화
+
+    코드 분석
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Form 심화 연습</title>
+</head>
+<body>
+
+    <h1>학습 정보 입력</h1>
+
+    <form action="#" method="get">
+
+        <fieldset>
+            <legend>기본 정보</legend>
+
+            <label for="name">이름</label>
+            <input type="text" id="name" name="name" required>
+
+            <br><br>
+
+            <label for="email">이메일</label>
+            <input type="email" id="email" name="email">
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>학습 정보</legend>
+
+            <label for="subject">관심 과목</label>
+
+            <select id="subject" name="subject">
+                <option value="html">HTML</option>
+                <option value="css">CSS</option>
+                <option value="java">Java</option>
+                <option value="python">Python</option>
+            </select>
+
+            <br><br>
+
+            <label for="message">학습 목표</label>
+            <br>
+
+            <textarea id="message" name="message"
+                      rows="5" cols="30"
+                      placeholder="학습 목표를 입력하세요.">
+            </textarea>
+        </fieldset>
+
+        <br>
+
+        <button type="submit">제출하기</button>
+        <button type="reset">다시 작성하기</button>
+
+    </form>
+
+</body>
+</html>
+
+코드 실행 과정
+
+1) form 태그로 입력 정보를 하나의 양식으로 묶는다.
+2) fieldset으로 기본 정보와 학습 정보를 구분한다.
+3) legend로 각 입력 그룹의 제목을 표시한다.
+4) select와 option으로 관심 과목을 선택할 수 있도록 만든다.
+5) textarea로 여러 줄의 학습 목표를 입력받는다.
+6) submit 버튼으로 폼을 제출하고 reset 버튼으로 입력 내용을 초기화한다.
+
+※ action="#"은 실제 정보를 저장하는 서버 주소가 아니다.
+실제 정보 전송과 저장에는 서버 측 처리가 필요하다.
+
+    복습하면서 알게 된 점
+
+이번에는 기존에 배운 input 외에도 다양한 Form 태그를 사용할 수 있다는 것을 알게 되었다.
+
+특히 fieldset과 legend를 활용하면 입력 항목을 목적에 따라 구분할 수 있고,
+textarea를 사용하면 여러 줄의 내용을 입력받을 수 있다는 점을 이해했다.
+
+또한 버튼도 type에 따라 서로 다른 기능을 수행한다는 것을 배웠다.
+
+📌 AI 활용 복습 문제
+
+Q1. fieldset 태그는 어떤 역할을 하는가?
+
+A1. 서로 관련된 입력 항목들을 하나의 그룹으로 묶는다.
+
+Q2. legend 태그는 어떤 역할을 하는가?
+
+A2. fieldset으로 묶인 입력 그룹의 제목을 지정한다.
+
+Q3. select와 option의 관계는 무엇인가?
+
+A3. select는 선택 목록을 만들고 option은 목록 안에 들어가는 선택 항목을 만든다.
+
+Q4. textarea와 input의 차이점은 무엇인가?
+
+A4. input은 주로 한 줄의 정보를 입력받고 textarea는 여러 줄의 글을 입력받는다.
+
+Q5. button의 reset과 submit은 어떤 차이가 있는가?
+
+A5. reset은 입력 내용을 초기화하고 submit은 폼에 입력된 정보를 제출한다.
